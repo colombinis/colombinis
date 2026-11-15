@@ -1,18 +1,13 @@
 
 start_marker = "<!-- TRENDS_START -->
 
-*Última actualización: 2026-11-08 09:46 (Argentina)*
+*Última actualización: 2026-11-15 10:16 (Argentina)*
 
-- **IA**: un cafecito riquito riquito es ia
-- **LLM**: llm council skill, lm studio, notebook lm
-- **RAG**: rag and bone
-- **n8n**: n8n releases, n8n ai
-- **ollama**: ollama api key, hugging face, qwen
-- **MCP**: chrome devtools mcp, godot mcp, codebase memory mcp
-- **Python**: python logo, ball python, python data analysis
-- **PHP**: laravel, xampp, usd to php
-- **Laravel**: laravel 13
-- **Docker**: install docker ubuntu, docker download
-- **Node.js**: descargar node.js, que es node.js
+- **IA**: grok ai, capibara ia
+- **IA generativa**: ia generativa de imagenes
+- **LLM**: awesome free llm api, llm stats, claude code
+- **RAG**: graph rag
+- **n8n**: nod n8n, node js, n8n latest version
+- **ollama**: openrouter, ollama claude code, ollama download
 
 <!-- TRENDS_END -->"
