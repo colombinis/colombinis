@@ -1,20 +1,19 @@
 
 start_marker = "<!-- TRENDS_START -->
 
-*Última actualización: 2026-11-22 10:37 (Argentina)*
+*Última actualización: 2026-11-29 11:21 (Argentina)*
 
-- **IA**: me parece que te vi bailando un dia ia, janitor ia, pollo ia
-- **LLM**: llm council, llm meaning
-- **RAG**: rag meaning, rag n bone man
-- **agentes IA**: que son los agentes de ia
-- **n8n**: n8n academy, nod n8n
-- **ollama**: ollama run
-- **Chroma**: chroma squad
-- **MCP**: linkedin mcp, penpot mcp, context7 mcp
-- **Python**: python web framework, walmart near me, python programming tutorial
-- **PHP**: php 8.6, blade php, vulnerabilidad en php
-- **Docker**: kiri docker, docker logo, docker containerization
-- **TypeScript**: typescript que es
-- **Node.js**: walmart near me, node.js backend
+- **IA**: yollo ia, proxus ia
+- **LLM**: que es un llm
+- **RAG**: what is rag in ai
+- **n8n**: runway, tactiq ai, lovable ai
+- **ollama**: glm, inkling 2 mini, lm studio
+- **Chroma**: chroma console, chroma ai
+- **MCP**: suno mcp, mobbin mcp, adobe illustrator mcp
+- **Python**: python sebae, python bivittatus, monty python y el santo grial
+- **PHP**: xampp, usd to php today
+- **Magento**: magento ecommerce
+- **Docker**: docker rebrand, docker sandboxes, podman vs docker
+- **Node.js**: descargar node.js, node.js lts, node.js download
 
 <!-- TRENDS_END -->"
