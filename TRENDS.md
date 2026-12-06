@@ -1,19 +1,19 @@
 
 start_marker = "<!-- TRENDS_START -->
 
-*Última actualización: 2026-11-29 11:21 (Argentina)*
+*Última actualización: 2026-12-06 11:16 (Argentina)*
 
-- **IA**: yollo ia, proxus ia
-- **LLM**: que es un llm
-- **RAG**: what is rag in ai
-- **n8n**: runway, tactiq ai, lovable ai
-- **ollama**: glm, inkling 2 mini, lm studio
-- **Chroma**: chroma console, chroma ai
-- **MCP**: suno mcp, mobbin mcp, adobe illustrator mcp
-- **Python**: python sebae, python bivittatus, monty python y el santo grial
-- **PHP**: xampp, usd to php today
-- **Magento**: magento ecommerce
-- **Docker**: docker rebrand, docker sandboxes, podman vs docker
-- **Node.js**: descargar node.js, node.js lts, node.js download
+- **IA**: emma ia, moment ia, la novela ia
+- **LLM**: google ai studio, openset llm, llm stats
+- **RAG**: rag pipeline, rag doll aerosmith
+- **n8n**: n8n mcp, que es n8n y para que sirve
+- **ollama**: hugging face, descargar ollama
+- **MCP**: colab mcp, supabase mcp, n8n mcp
+- **Python**: forex api python, coffee, list comprehension python
+- **Pydantic**: pydantic ai
+- **PHP**: in_array php, php baterias, usd to php
+- **Laravel**: rust, laravel rust, laravel for go
+- **Docker**: docker compose up, github, docker hat
+- **Node.js**: node js
 
 <!-- TRENDS_END -->"
